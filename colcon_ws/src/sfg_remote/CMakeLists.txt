@@ -38,12 +38,12 @@ sfg_utils__add_component("remote" "${PROJECT_NAME}::Remote"
     sfg_utils::sfg_utils
     PUBLIC
     cv_bridge::cv_bridge
-    ${geometry_msgs_TARGETS}
+    geometry_msgs::geometry_msgs
     image_transport::image_transport
     rclcpp::rclcpp
-    ${sensor_msgs_TARGETS}
-    ${sfg_agent_msgs_TARGETS}
-    ${sfg_hardware_interface_msgs_TARGETS}
+    sensor_msgs::sensor_msgs
+    sfg_agent_msgs::sfg_agent_msgs
+    sfg_hardware_interface_msgs::sfg_hardware_interface_msgs
     sfg_imgui_vendor::sfg_imgui_vendor
     EXPORT_DEPENDENCIES
     cv_bridge
