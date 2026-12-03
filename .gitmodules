@@ -1,9 +1,12 @@
 [submodule "colcon_ws/src/sfg_agent_common"]
 	path = colcon_ws/src/sfg_agent_common
 	url = ../sfg_agent_common.git
+	branch = kilted
 [submodule "colcon_ws/src/sfg_imgui_vendor"]
 	path = colcon_ws/src/sfg_imgui_vendor
 	url = ../sfg_imgui_vendor.git
+	branch = kilted
 [submodule ".devcontainer"]
 	path = .devcontainer
 	url = ../sfg_agent_devcontainer.git
+	branch = kilted
