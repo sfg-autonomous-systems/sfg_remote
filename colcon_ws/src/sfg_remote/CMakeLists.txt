@@ -14,6 +14,7 @@ find_package(ament_cmake REQUIRED)
 find_package(cv_bridge REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(image_transport REQUIRED)
+find_package(magic_enum REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(rclcpp_components REQUIRED)
 find_package(sensor_msgs REQUIRED)
@@ -34,6 +35,7 @@ sfg_utils__add_component("remote" "${PROJECT_NAME}::Remote"
     "src/remote_component.cpp"
     DEPENDENCIES
     PRIVATE
+    magic_enum::magic_enum
     rclcpp_components::component
     sfg_utils::sfg_utils
     PUBLIC
