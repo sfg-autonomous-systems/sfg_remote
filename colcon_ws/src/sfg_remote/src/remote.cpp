@@ -1,5 +1,9 @@
 #include "sfg_remote/remote.hpp"
 
+#include <magic_enum/magic_enum.hpp>
+#if __has_include(<magic_enum/magic_enum_bitwise.hpp>)
+#include <magic_enum/magic_enum_bitwise.hpp>
+#endif
 #include <SDL3/SDL.h>
 
 #include "sfg_remote/app/remote_gui.hpp"
