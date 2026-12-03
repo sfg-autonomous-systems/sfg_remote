@@ -1,9 +1,12 @@
 [submodule "colcon_ws/src/sfg_agent_common"]
 	path = colcon_ws/src/sfg_agent_common
 	url = ../sfg_agent_common.git
+	branch = humble
 [submodule "colcon_ws/src/sfg_imgui_vendor"]
 	path = colcon_ws/src/sfg_imgui_vendor
 	url = ../sfg_imgui_vendor.git
+	branch = humble
 [submodule ".devcontainer"]
 	path = .devcontainer
 	url = ../sfg_agent_devcontainer.git
+	branch = humble
