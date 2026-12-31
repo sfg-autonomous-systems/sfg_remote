@@ -45,15 +45,6 @@ sfg_utils__add_component("remote" "${PROJECT_NAME}::Remote"
     sfg_agent_msgs::sfg_agent_msgs
     sfg_hardware_interface_msgs::sfg_hardware_interface_msgs
     sfg_imgui_vendor::sfg_imgui_vendor
-    EXPORT_DEPENDENCIES
-    cv_bridge
-    geometry_msgs
-    image_transport
-    rclcpp
-    sensor_msgs
-    sfg_agent_msgs
-    sfg_hardware_interface_msgs
-    sfg_imgui_vendor
 )
 
 if(BUILD_TESTING)
